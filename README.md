@@ -1,3 +1,9 @@
+## Digicraft 維護說明
+
+> 呢個 repo 基於 [Pixel Agents](https://github.com/pixel-agents-hq/pixel-agents)，此 Fork 由 Digicraft 維護。原專案版權聲明 © 2026 Pablo De Lucca 已保留，詳見 [原有 MIT 授權](LICENSE)。
+
+> This fork is based on [Pixel Agents](https://github.com/pixel-agents-hq/pixel-agents) and maintained by Digicraft. The original copyright notice and [MIT license](LICENSE) are retained.
+
 <h1 align="center">
   <a href="https://github.com/pixel-agents-hq/pixel-agents/discussions">
     <img src="webview-ui/public/banner.png" alt="Pixel Agents" width="728">
